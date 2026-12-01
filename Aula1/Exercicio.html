@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"  id="inpNome">
+    <input type="text"  id="inpSobrenome">
+    <button id="btnNome">Nome completo</button>
+    <input type="text"  id="inpNomeCompleto">
+    <label for="" id="lblNomeCompleto"></label>
+    <script>
+        let inpNome = document.querySelector("#inpNome");
+        let inpSobrenome = document.querySelector("#inpSobrenome");
+        let btnNome = document.querySelector("#btnNome");
+        let inpNomeCompleto = document.querySelector("#inpNomeCompleto");
+        let lblNomeCompleto = document.querySelector("#lblNomeCompleto");
+        
+
+        btnNome.onclick = () => {
+            let nome = inpNome.value;
+            let sobrenome = inpSobrenome.value;
+            inpNomeCompleto.value = `${nome} ${sobrenome}`;
+            lblNomeCompleto.innerHTML = `${nome} ${sobrenome}`;
+        };
+    </script>
+</body>
+</html>

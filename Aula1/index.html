@@ -1,0 +1,34 @@
+ <!DOCTYPE html>  <!--Tag correspondente a versão do html-->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>..: Web 1 :..</title>
+    <style>
+        label{
+            color: red;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <label for="">Meu nome </label>
+    <input type="text"  id="inpNome">
+    <button id="btnMensagem">Mensagem</button>
+    <input type="text" id="inpMensagem">
+
+    <script>
+        let inpNome = document.querySelector("#inpNome");
+        let btnMensagem = document.querySelector("#btnMensagem");
+        let inpMensagem = document.querySelector("#inpMensagem");
+
+        btnMensagem.addEventListener("click", () => {
+            let nome = inpNome.value;
+            inpMensagem.value = `Olá ${nome}`
+        });
+
+    </script>
+</body>
+</html>
