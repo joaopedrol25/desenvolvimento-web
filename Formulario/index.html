@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="logo"> Tech Eventos</div>
+        <nav class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Programacao</a>
+            <a href="#">Palestrantes</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+        <div class="form-container">
+
+            <h1>Formulario de Inscrição</h1>
+
+            <form action="#" method="post">
+                <div class="grupo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                </div>
+                <div class="grupo">
+                    <label for="email">E-mail:</label>
+                    <input type="text" id="nome" name="email" placeholder="Digite seu e-mail">
+                </div>
+                <div class="group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="telefone" name="telefone" placeholder="(xx) xxxxxx-xxxx">
+                </div>
+
+                <div class="grupo">
+                    <label for="tel">Curso/Instituição:</label>
+                    <select id="curso" title="curso" required>
+                        <option>Selecione uma opção:</option>
+                        <option>Informática</option>
+                        <option>Análise e Desenvolvimento de Sistemas</option>
+                        <option>Eletrônica</option>
+                        <option>Outros</option>
+                    </select>
+                </div>
+                <div class="grupo">
+                    <p class="rotulo">Turno de Preferência:</p>
+                    <div class="opcoes">
+                        <label><input type="radio" name="turno" value="manha"> Manhã </label>
+                        <label><input type="radio" name="turno" value="tarde"> Tarde </label>
+                        <label><input type="radio" name="turno" value="noite"> Noite </label>
+                    </div>
+                </div>
+                <div class="grupo">
+                    <p class="rotulo">Áreas de Interesse:</p>
+                    <div class="opcoes">
+                        <label><input type="checkbox" name="interesse" value="programacao" checked> Programação</label>
+                        <label><input type="checkbox" name="interesse" value="desenvolvimento">
+                            Desenvolvimento Web</label>
+                        <label><input type="checkbox" name="interesse" value="bd"> Banco de
+                            Dados</label>
+                    </div>
+                </div>
+
+                <div class="grupo">
+                    <label for="">Mensagem ou Observação:</label>
+                    <textarea id="msg" name="mensagem" rows="5" cols="30"
+                        placeholder="Dúvidas ou Informações adicionais..." maxlength="500"></textarea>
+                </div>
+                <div class="botoes">
+                    <button type="submit" class="btn-enviar">Enviar Inscrição</button>
+                    <button type="reset" class="btn-limpar">Limpar</button>
+                </div>
+
+            </form>
+
+
+
+    </main>
+
+
+
+
+    <footer>
+        <p><strong>TechEventos</strong> -- Feira de Tecnologia</p>
+        <p>Rua das Flores, abc, 123, Natividae</p>
+        <p>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Contato</a>
+        </p>
+        <p>© 2026 — Todos os direitos reservados</p>
+
+    </footer>
+</body>
+
+</html>
